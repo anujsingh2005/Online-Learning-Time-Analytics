@@ -1,0 +1,9 @@
+[
+  {"subject": "Math",      "start_time": 1, "duration_min": 45, "productivity_score": 7.5},
+  {"subject": "Physics",   "start_time": 2, "duration_min": 60, "productivity_score": 8.0},
+  {"subject": "Math",      "start_time": 3, "duration_min": 30, "productivity_score": 6.0},
+  {"subject": "Chemistry", "start_time": 4, "duration_min": 75, "productivity_score": 7.0},
+  {"subject": "Physics",   "start_time": 5, "duration_min": 90, "productivity_score": 6.5},
+  {"subject": "Math",      "start_time": 6, "duration_min": 55, "productivity_score": 8.5},
+  {"subject": "Chemistry", "start_time": 7, "duration_min": 40, "productivity_score": 7.8}
+]
